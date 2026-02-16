@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Guess a Number from 0 - 10</h1>
+    <input type="text">
+    <button></button>
+</body>
+</html>
+<script>
+    let numberInputElement = document.getElementById('numberInput')
+    let outputElement = document.getElementById('output')
+    //2
+    // console.log(randomNumber);
+
+    function guessNumber() {
+        let randomNumber = Math.floor(Math.random() * 11)
+        let guessedNumber = +numberInputElement.value
+        
+        if (guessNumber < 0) {
+            outputElement.innerHTML = `invalid number, try again`
+            outputElement.style.color = 'red'
+        }
+        else if (guessNumber > 10) {
+            
+        }
+    }
+</script>
